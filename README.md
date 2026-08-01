@@ -1,8 +1,12 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frameflow
+
+Frameflow is a Next.js 16 App Router landing page with Supabase email/password authentication using `@supabase/ssr`.
 
 ## Getting Started
 
-First, run the development server:
+Copy `.env.example` to `.env.local` and fill in your Supabase project URL and publishable key. In Supabase Auth URL configuration, add `http://localhost:3000/auth/confirm` for local development and the equivalent production callback URL.
+
+Then run the development server:
 
 ```bash
 npm run dev
@@ -14,9 +18,7 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open [http://localhost:3000](http://localhost:3000). The app includes sign-up, sign-in, email confirmation, password reset, password update, sign-out, session refresh, and a protected dashboard.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
